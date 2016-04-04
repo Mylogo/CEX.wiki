@@ -16,5 +16,5 @@ The Results object is an object where you can get his parameters from.
 Now you need to make an annotation above the method:    
 **Annotation**  
 `@Command(format="/punish <player>")`    
-The Command annotation has the parameter format. There you tell CEX the name and parameters of your command.    
-In this example our command name is "punish" and we expect only ONE parameter which must be a player.
+The Command annotation has the _parameter format_. There you tell CEX the _name_ and _parameters_ of your command.    
+In this example our command name is **"punish"** and we expect only ONE parameter which must be a **player**.
