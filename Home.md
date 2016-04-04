@@ -1,18 +1,11 @@
-### How to use CEX  
+### How to use CEX - CommandExecutor  
   
 ## Setup:  
 • Add CEX.jar to your /plugins/ folder  
 • Eclipse: add CEX.jar as an external jar File  
   
 ## Usage:  
-`public class MyExecutor {
+In this example we are gonna make a punish command.  
+To use CEX you need to create a method with the following parameters:  
 
-	@Command(format="/punish <player>")
-	public void punishCommand(CommandSender sender, Results res){
-
-		Player p = res.getPlayer(0);
-		p.damage(5);
-
-	}
-
-}`
+`public void punishPlayer(CommandSender sender, Results res){}`
