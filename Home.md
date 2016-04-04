@@ -8,4 +8,6 @@
 In this example we are gonna make a punish command.  
 To use CEX you need to create a method with the following parameters:  
 
-`public void punishPlayer(CommandSender sender, Results res){}`
+`public void punishPlayer(CommandSender sender, Results res){
+
+}`
